@@ -1,0 +1,9 @@
+[package]
+name = "elysium-online-checker"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+flate2 = "1.0"
+chrono = "0.4"
+regex = "1.10"
